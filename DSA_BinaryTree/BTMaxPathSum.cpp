@@ -15,6 +15,6 @@ public:
     int maxPathSum(TreeNode* root) {
         int maxi = INT_MIN;
         maxDepth(root, maxi);
-        return maxi; // maxisum returned
+        return maxi; // maxisum returneddd
     }
 };
